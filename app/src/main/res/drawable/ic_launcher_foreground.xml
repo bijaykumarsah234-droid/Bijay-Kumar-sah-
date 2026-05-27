@@ -1,0 +1,45 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Shield Background Accent -->
+    <path
+        android:fillColor="#FFD700"
+        android:fillType="nonZero"
+        android:pathData="M 54,16 L 86,32 L 86,64 C 86,81 72,94 54,98 C 36,94 22,81 22,64 L 22,32 Z"/>
+        
+    <!-- Inner Shield (Navy Blue contrast) -->
+    <path
+        android:fillColor="#0A1D37"
+        android:pathData="M 54,20 L 82,34 L 82,62 C 82,77 69,89 54,93 C 39,89 26,77 26,62 L 26,34 Z"/>
+
+    <!-- Gold Star of Excellence -->
+    <path
+        android:fillColor="#FFD700"
+        android:pathData="M 54,26 L 56.5,31 L 62,31 L 57.5,34.5 L 59.2,40 L 54,36.5 L 48.8,40 L 50.5,34.5 L 46,31 L 51.5,31 Z"/>
+
+    <!-- Open Book (Left Page) - White with Gold border -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 52,48 C 45,45 37,45 32,48 L 32,68 C 37,65 45,65 52,68 Z"/>
+
+    <!-- Open Book (Right Page) - White with Gold border -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M 56,48 C 63,45 71,45 76,48 L 76,68 C 71,65 63,65 56,68 Z"/>
+
+    <!-- Book Spine Divider -->
+    <path
+        android:strokeColor="#FFD700"
+        android:strokeWidth="1.5"
+        android:pathData="M 54,48 L 54,68"/>
+
+    <!-- Decorative Pages Stack lines -->
+    <path
+        android:strokeColor="#0A1D37"
+        android:strokeWidth="0.8"
+        android:pathData="M 36,54 L 48,54 M 36,59 L 48,59 M 36,64 L 48,64 M 60,54 L 72,54 M 60,59 L 72,59 M 60,64 L 72,64"/>
+        
+</vector>

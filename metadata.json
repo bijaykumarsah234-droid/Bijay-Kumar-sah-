@@ -1,0 +1,6 @@
+{
+  "name": "Shree Ganesh School",
+  "description": "The official Shree Ganesh English boarding school app with role-based features for teachers, students, and parents, supporting notices, attendance, results, calendars, and educational videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
